@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study On — курсы английского языка в Астане | Цены и запись</title>
+<meta name="description" content="Study On: курсы английского для детей, взрослых и подготовка к IELTS в Астане. Прозрачные цены, бесплатный тест уровня, запись через WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#1F2D3A;      /* графит */
+  --main:#2F5D62;      /* приглушённый бирюзовый */
+  --soft:#EEF2F1;      /* светлый фон секций */
+  --gold:#B8924A;      /* акцент, только мелкие детали */
+  --ink:#27333D;
+  --muted:#64717B;
+  --line:#DCE3E3;
+  --wa:#1FA855;
+  --font:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:#fff;line-height:1.65;font-size:17px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.01em;color:var(--dark)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:80px 0}
+h2{font-size:clamp(27px,4vw,38px);margin-bottom:12px;font-weight:800}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:38px}
+
+/* шапка */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;font-size:22px;text-decoration:none;color:var(--dark)}
+.logo b{color:var(--main)}
+nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:10px;font:700 16px var(--font);text-decoration:none;border:0;cursor:pointer;transition:background .2s}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#188a47}
+.btn-main{background:var(--main);color:#fff}
+.btn-main:hover{background:#264c50}
+.btn-line{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-sm{padding:10px 18px;font-size:14px}
+
+/* первый экран */
+.hero{background:var(--dark);color:#fff;padding:76px 0 84px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(34px,5.2vw,56px);font-weight:800;margin-bottom:20px}
+.hero .sub{font-size:19px;color:#C5D0D6;max-width:48ch;margin-bottom:30px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.proof{display:flex;gap:34px;margin-top:40px;color:#AEBBC3;font-size:15px;flex-wrap:wrap}
+.proof strong{display:block;font-size:22px;color:#fff}
+
+/* карточка цен */
+.ticket{background:#fff;color:var(--ink);border-radius:16px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.ticket small{color:var(--muted);font-size:14px}
+.ticket .big{font-weight:800;font-size:46px;color:var(--main);line-height:1.1;margin:6px 0 4px}
+.ticket .big span{font-size:17px;color:var(--muted);font-weight:500}
+.ticket ul{list-style:none;padding:0;margin:16px 0 22px;border-top:1px solid var(--line)}
+.ticket li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ticket li b{color:var(--dark);white-space:nowrap}
+.ticket .btn{width:100%}
+
+/* тарифы */
+#tarify{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px;display:flex;flex-direction:column;position:relative}
+.plan.hot{border:2px solid var(--main)}
+.plan.hot::before{content:"Выбирают чаще всего";position:absolute;top:-12px;left:20px;background:var(--main);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.plan h3{font-size:20px}
+.plan .who{color:var(--muted);font-size:14px;margin:4px 0 16px}
+.price{font-size:30px;font-weight:800;color:var(--main);line-height:1.1}
+.price span{display:block;font-size:14px;color:var(--muted);font-weight:500;margin-top:4px}
+.plan ul{list-style:none;padding:0;margin:18px 0 22px;font-size:15px;flex:1}
+.plan li{padding:6px 0 6px 24px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--main);font-weight:800}
+.plan .btn{width:100%}
+.note{margin-top:22px;color:var(--muted);font-size:14px}
+
+/* направления */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{padding:24px;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px}
+.svc h3{font-size:19px;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+
+/* шаги */
+#shagi{background:var(--dark)}
+#shagi h2{color:#fff}
+#shagi .lead{color:#AEBBC3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{counter-increment:s;padding-top:18px;border-top:2px solid var(--gold)}
+.step::before{content:counter(s);font-weight:800;font-size:30px;color:var(--gold)}
+.step h3{font-size:18px;margin:6px 0;color:#fff}
+.step p{color:#AEBBC3;font-size:15px}
+
+/* отзывы */
+.quote{background:var(--soft);border-radius:12px;padding:24px}
+.quote p{margin-bottom:14px}
+.quote cite{font-style:normal;font-weight:700;color:var(--dark);font-size:15px}
+.quote span{display:block;color:var(--muted);font-size:13px;font-weight:400}
+
+/* FAQ */
+#faq{background:var(--soft)}
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;color:var(--dark);font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--main);line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);max-width:62ch}
+
+/* форма */
+.formbox{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact p{margin:10px 0;color:var(--muted)}
+.contact strong{color:var(--dark)}
+form{background:var(--soft);border-radius:16px;padding:30px;display:grid;gap:16px}
+label{font-weight:700;font-size:14px;color:var(--dark);display:grid;gap:6px}
+input,select{font:400 16px var(--font);padding:13px 14px;border:1px solid #C3CFCF;border-radius:10px;width:100%;background:#fff}
+input:focus,select:focus{border-color:var(--main);outline:3px solid #cfe0e0}
+
+footer{background:var(--dark);color:#93A1AB;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* плавающая кнопка WhatsApp */
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--wa);color:#fff;border-radius:999px;padding:14px 22px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.fab:hover{background:#188a47}
+
+@media (max-width:920px){
+  .hero .wrap,.formbox{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr 1fr}
+  .grid3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  nav a:not(.btn){display:none}
+  section{padding:58px 0}
+}
+@media (max-width:560px){
+  .plans,.steps{grid-template-columns:1fr}
+  .hero{padding:48px 0 56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#">Study<b>On</b></a>
+    <nav>
+      <a href="#tarify">Цены</a>
+      <a href="#kursy">Курсы</a>
+      <a href="#shagi">Как начать</a>
+      <a href="#faq">Вопросы</a>
+      <a class="btn btn-wa btn-sm" href="#" data-wa="Здравствуйте! Хочу узнать подробнее о курсах английского в Study On.">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Начните говорить по-английски уже через 3 месяца</h1>
+      <p class="sub">Малые группы, опытные преподаватели и честные цены, которые видно сразу. Пройдите бесплатный тест уровня в WhatsApp и начните заниматься на этой неделе.</p>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="#" data-wa="Здравствуйте! Хочу пройти бесплатный тест уровня английского.">Бесплатный тест уровня</a>
+        <a class="btn btn-line" href="#tarify">Смотреть цены</a>
+      </div>
+      <div class="proof">
+        <div><strong>до 8 человек</strong>в группе</div>
+        <div><strong>A1 — C1</strong>все уровни</div>
+        <div><strong>Бесплатно</strong>тест и пробный урок</div>
+      </div>
+    </div>
+
+    <aside class="ticket" aria-label="Краткий прайс">
+      <small>Занятия английским от</small>
+      <div class="big">35 000 ₸ <span>/ месяц</span></div>
+      <ul>
+        <li><span>Дети и подростки</span><b>35 000 ₸</b></li>
+        <li><span>Взрослые (группа)</span><b>45 000 ₸</b></li>
+        <li><span>IELTS / TOEFL</span><b>120 000 ₸</b></li>
+        <li><span>Индивидуально</span><b>8 000 ₸ / занятие</b></li>
+      </ul>
+      <a class="btn btn-main" href="#zapis">Записаться на пробный урок</a>
+    </aside>
+  </div>
+</section>
+
+<section id="tarify">
+  <div class="wrap">
+    <h2>Прозрачные цены без сюрпризов</h2>
+    <p class="lead">Вы платите ровно ту сумму, которая указана. Базовые учебные материалы уже включены.</p>
+    <div class="plans">
+      <article class="plan">
+        <h3>Дети и подростки</h3><p class="who">От 6 до 16 лет</p>
+        <div class="price">35 000 ₸<span>в месяц</span></div>
+        <ul><li>2 занятия в неделю по 1 часу</li><li>Игры, диалоги, мини-проекты</li><li>Отчёт о прогрессе для родителей</li></ul>
+        <a class="btn btn-main" href="#" data-wa="Здравствуйте! Интересует курс для детей и подростков (35 000 ₸/мес). Расскажите подробнее.">Записаться</a>
+      </article>
+      <article class="plan hot">
+        <h3>Взрослые</h3><p class="who">Разговорный и общий английский</p>
+        <div class="price">45 000 ₸<span>в месяц</span></div>
+        <ul><li>2 занятия в неделю по 1,5 часа</li><li>Группы до 8 человек</li><li>Вечерние и выходные группы</li></ul>
+        <a class="btn btn-main" href="#" data-wa="Здравствуйте! Интересует курс для взрослых (45 000 ₸/мес). Расскажите подробнее.">Записаться</a>
+      </article>
+      <article class="plan">
+        <h3>IELTS и TOEFL</h3><p class="who">Для учёбы и релокации</p>
+        <div class="price">120 000 ₸<span>за 8 недель</span></div>
+        <ul><li>Пробные тесты на время</li><li>Проверка письма и речи</li><li>Стратегии для каждой части</li></ul>
+        <a class="btn btn-main" href="#" data-wa="Здравствуйте! Интересует подготовка к IELTS/TOEFL (120 000 ₸). Расскажите подробнее.">Записаться</a>
+      </article>
+      <article class="plan">
+        <h3>Индивидуально</h3><p class="who">Программа под вашу цель</p>
+        <div class="price">8 000 ₸<span>за занятие</span></div>
+        <ul><li>Гибкое расписание</li><li>Деловой английский, собеседования</li><li>В центре или онлайн</li></ul>
+        <a class="btn btn-main" href="#" data-wa="Здравствуйте! Интересуют индивидуальные занятия (8 000 ₸/занятие). Расскажите подробнее.">Записаться</a>
+      </article>
+    </div>
+    <p class="note">Цены указаны в тенге. Скидка 10% при записи двух членов одной семьи.</p>
+  </div>
+</section>
+
+<section id="kursy">
+  <div class="wrap">
+    <h2>Курс под вашу цель</h2>
+    <p class="lead">Сдать экзамен, свободно говорить на работе или помочь ребёнку с учёбой — выберите своё направление.</p>
+    <div class="grid3">
+      <div class="svc"><h3>Общий английский</h3><p>Говорить, понимать и писать уверенно в повседневных ситуациях.</p></div>
+      <div class="svc"><h3>Деловой английский</h3><p>Письма, презентации, собеседования и переговоры для роста в карьере.</p></div>
+      <div class="svc"><h3>Школьная программа</h3><p>Грамматика, речь и подготовка к контрольным для учеников 5–11 классов.</p></div>
+      <div class="svc"><h3>IELTS и TOEFL</h3><p>Полная подготовка к экзамену для поступления или обучения за рубежом, в том числе по программе «Болашак».</p></div>
+      <div class="svc"><h3>Онлайн-занятия</h3><p>Учитесь в прямом эфире из любой точки Казахстана.</p></div>
+      <div class="svc"><h3>Группы для компаний</h3><p>Обучение сотрудников в вашем офисе, стоимость обсуждается индивидуально.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="shagi">
+  <div class="wrap">
+    <h2>Как начать заниматься</h2>
+    <p class="lead">От первого сообщения до первого урока проходит меньше недели.</p>
+    <div class="steps">
+      <div class="step"><h3>Напишите нам</h3><p>Достаточно одного сообщения в WhatsApp.</p></div>
+      <div class="step"><h3>Пройдите тест</h3><p>10 минут, бесплатно, с разбором результата.</p></div>
+      <div class="step"><h3>Подберём группу</h3><p>Учтём ваш уровень и удобное время.</p></div>
+      <div class="step"><h3>Пробный урок</h3><p>Попробуйте без обязательств, потом решите.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Что говорят ученики</h2>
+    <p class="lead">Это примеры отзывов. Замените их настоящими.</p>
+    <div class="grid3">
+      <div class="quote"><p>За два месяца я начал свободно общаться с коллегами на английском. Маленькие группы реально работают.</p><cite>Аружан Б.<span>Курс для взрослых</span></cite></div>
+      <div class="quote"><p>Дочка ждёт занятий, а оценки в школе заметно выросли.</p><cite>Марат К.<span>Родитель, детская группа</span></cite></div>
+      <div class="quote"><p>Пробные тесты были точь-в-точь как на экзамене. IELTS сдала с первого раза.</p><cite>Айгерим Т.<span>Подготовка к IELTS</span></cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <h2>Частые вопросы</h2>
+    <details><summary>Тест уровня действительно бесплатный?</summary><p>Да. Он занимает около 10 минут, и вы ничем не обязаны после него записываться.</p></details>
+    <details><summary>Можно ли попробовать до оплаты?</summary><p>Да, первый пробный урок бесплатный. Вы оплачиваете курс только если вам всё понравилось.</p></details>
+    <details><summary>Как оплатить обучение?</summary><p>Через Kaspi, переводом или наличными в центре. Для длительных курсов возможна рассрочка.</p></details>
+    <details><summary>Где находится центр?</summary><p>Напишите нам в WhatsApp, и мы пришлём точный адрес и ссылку на 2ГИС.</p></details>
+  </div>
+</section>
+
+<section id="zapis">
+  <div class="wrap formbox">
+    <div class="contact">
+      <h2>Запишитесь на бесплатный тест уровня</h2>
+      <p>Заполните форму, и сообщение сразу откроется в WhatsApp. Менеджер Study On быстро вам ответит.</p>
+      <p><strong>Режим работы:</strong> пн–сб, 9:00–20:00</p>
+      <p><strong>Ответ:</strong> обычно в течение часа</p>
+    </div>
+    <form id="lead" novalidate>
+      <label>Имя<input name="name" autocomplete="name" required></label>
+      <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7 ___ ___ __ __" required></label>
+      <label>Какой курс интересует
+        <select name="course">
+          <option>Дети и подростки</option>
+          <option selected>Взрослые</option>
+          <option>IELTS / TOEFL</option>
+          <option>Индивидуальные занятия</option>
+          <option>Деловой английский</option>
+        </select>
+      </label>
+      <button class="btn btn-wa" type="submit">Отправить в WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="y"></span> Study On — центр английского языка, Астана</span><span>Цены ориентировочные и могут меняться.</span></div>
+</footer>
+
+<a class="fab" href="#" data-wa="Здравствуйте! Хочу узнать подробнее о курсах английского в Study On." aria-label="Написать в WhatsApp">Написать в WhatsApp</a>
+
+<script>
+/* ===== ЗАМЕНИТЕ НОМЕР: формат 7XXXXXXXXXX без плюса и пробелов ===== */
+const WHATSAPP_NUMBER = "77000000000";
+
+const wa = t => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
+
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = wa(a.dataset.wa);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+document.getElementById('lead').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+  if (!name || !phone) { (name ? f.phone : f.name).focus(); return; }
+  const msg = `Здравствуйте! Меня зовут ${name}. Хочу записаться на курс: ${f.course.value}. Мой номер: ${phone}. Подскажите, когда можно пройти бесплатный тест уровня?`;
+  window.open(wa(msg), "_blank", "noopener");
+});
+
+document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
